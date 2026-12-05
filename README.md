@@ -1,5 +1,8 @@
 # Capstone 2: EmporiUm Sales Analysis
 
+# 10 Minute Recorded Presentation:
+ https://drive.google.com/file/d/1rmp7nRZIFb7ciJje6by10ncx3420xqR9/view?usp=sharing 
+
 ## Project Overview
 This project analyzes in-store sales performance across South Carolina and Texas from 2022 to 2025. The goal is to identify sales trends, evaluate store and product performance, and provide marketing recommendations for the next quarter.
 
@@ -26,4 +29,6 @@ This project analyzes in-store sales performance across South Carolina and Texas
 ## Project Files
 - `ahmed_sales_analysis.ipynb` — Complete Python analysis and visualizations.
 - PowerPoint presentation — Key findings and marketing recommendations.
+
+
 
